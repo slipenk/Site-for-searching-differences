@@ -1,0 +1,84 @@
+:root {
+    --bg-color: #f4f4f9;
+    --card-bg: #ffffff;
+    --text-color: #333;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+h1 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: grid;
+    gap: 20px;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    border-left: 5px solid #3498db;
+}
+
+h3 {
+    margin-top: 0;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+
+.scroll-trap {
+    height: 100px;
+    overflow-y: scroll;
+    border: 1px solid #ccc;
+    padding: 10px;
+    background-color: #fafafa;
+}
+
+.scroll-trap::-webkit-scrollbar {
+    width: 15px;
+}
+
+.scroll-trap::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.scroll-trap::-webkit-scrollbar-thumb {
+    background: #e74c3c;
+    border-radius: 10px;
+    border: 3px solid #f1f1f1;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+    font-size: 0.9em;
+    color: #555;
+}
+
+input,
+select,
+button {
+    margin-top: 5px;
+    padding: 8px;
+    font-size: 1em;
+}
+
+fieldset {
+    border: 1px dashed #aaa;
+    margin-bottom: 10px;
+}

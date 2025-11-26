@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome vs Firefox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🕵️ Тест на уважність: Chrome vs Firefox</h1>
+    <p style="text-align: center;">Відкрийте цю сторінку у двох різних браузерах (Chrome vs Firefox) і знайдіть 10+
+        візуальних відмінностей.</p>
+
+    <div class="container">
+
+        <div class="card">
+            <h3>1. Елементи введення (Inputs)</h3>
+
+            <label>📅 Дата (Date):</label>
+            <input type="date">
+
+            <label>🕒 Час (Time):</label>
+            <input type="time">
+
+            <label>🎨 Вибір кольору (Color Picker):</label>
+            <input type="color" value="#3498db">
+
+            <label>📂 Вибір файлу (File Input):</label>
+            <input type="file">
+
+            <label>🔍 Пошук (Search - спробуйте щось ввести):</label>
+            <input type="search" placeholder="Введи текст...">
+        </div>
+
+        <div class="card">
+            <h3>2. Графіка та віджети</h3>
+
+            <label>🎚️ Діапазон (Range):</label>
+            <input type="range" min="0" max="100" value="50">
+            <label>🔋 Прогрес (Progress):</label>
+            <progress value="70" max="100"></progress>
+            <label>📏 Рівень (Meter):</label>
+            <meter min="0" max="100" low="30" high="70" optimum="80" value="85"></meter>
+        </div>
+
+        <div class="card">
+            <h3>3. Системні компоненти</h3>
+
+            <label>🎵 Аудіоплеєр (без джерела):</label>
+            <audio controls style="width: 100%; margin-top: 10px;"></audio>
+            <label>🔻 Деталі та підсумок (Details & Summary):</label>
+            <details style="border: 1px solid #ccc; padding: 10px; margin-top: 5px; cursor: pointer;">
+                <summary>Натисни, щоб розкрити</summary>
+                <p>Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of
+                    classical Latin literature from 45 BC, making it over 2000 years old.</p>
+            </details>
+        </div>
+
+        <div class="card">
+            <h3>4. CSS-рендеринг та смуга прокрутки (CSS Rendering & Scrollbar, with Webkit)</h3>
+            <div class="scroll-trap">
+                <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the
+                    industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type
+                    and scrambled it to make a type specimen book. It has survived not only five centuries, but also the
+                    leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s
+                    with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop
+                    publishing software like Aldus PageMaker including versions of Lorem Ipsum.</p>
+            </div>
+
+            <label>🖼️ Обробка зображень (Broken Image):</label>
+            <img src="non-existent-image.jpg" alt="Тут має бути картинка"
+                style="width: 100px; height: 100px; border: 1px solid red;">
+        </div>
+
+    </div>
+
+</body>
+
+</html>
